@@ -9,7 +9,7 @@ const translations = {
     },
     hero: {
       eyebrow: "Sirviendo desde 2022",
-      title: "Urban <span class=\"grad\">Barber</span>",
+      title: "Urban Barber",
       sub: "Bienvenido a un espacio donde la precisión, el estilo y la atención personalizada se combinan para ayudarte a lucir y sentirte de la mejor manera.",
       contact_us: "Contáctanos",
       services: "Ver servicios"
@@ -80,7 +80,7 @@ const translations = {
     },
     hero: {
       eyebrow: "Serving since 2022",
-      title: "Urban <span class=\"grad\">Barber</span>",
+      title: "Urban Barber",
       sub: "Welcome to a space where precision, style, and personalized attention combine to help you look and feel your best.",
       contact_us: "Contact US",
       services: "View services"
