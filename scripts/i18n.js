@@ -138,7 +138,7 @@ const translations = {
     footer: {
       premium: "Premium Barber Shop",
       rights: "© 2025 Urban Barber — All rights reserved &nbsp;",
-      made_by: "Made with ❤️ by"
+      made_by: "Hecho por"
     }
   }
 };
