@@ -12,57 +12,62 @@ const translations = {
       title: "Urban <span class=\"grad\">Barber</span>",
       sub: "Bienvenido a un espacio donde la precisión, el estilo y la atención personalizada se combinan para ayudarte a lucir y sentirte de la mejor manera.",
       contact_us: "Contáctanos",
-      scroll: "Bajar"
+      services: "Ver servicios"
     },
     welcome: {
       eyebrow: "Nuestra Historia",
-      title: "Bienvenido a <span class=\"grad\">Urban Barber</span>",
+      title: "Bienvenido a Urban Barber",
       p: "No creemos en los cortes de cabello genéricos. Cada persona tiene una esencia única, y nuestro trabajo es ayudarte a proyectarla de manera auténtica.<br><br>Somos una barbería enfocada en los detalles, la estructura facial y la imagen personal. Nos esforzamos para que cada cliente se vaya con un estilo que realmente conecte con su personalidad, su rostro y su estilo de vida.<br>Aquí, el servicio es directo, profesional y natural. Sin exageraciones. Solo buen trabajo, buenas vibras y resultados notables.",
       quote: "“No viniste a este mundo para ser una cara más en la multitud, sino para expresar algo único.”",
-      quote_cite: "-Paramahansa Yogananda",
+      quote_cite: "Paramahansa Yogananda",
       btn: "Ver Servicios →"
     },
     services: {
       eyebrow: "Lo que ofrecemos",
       title: "Servicios",
-      haircut_title: "✂ Corte de Cabello",
+      haircut_title: "Corte de Cabello",
       haircut_all: "Corte de cabello (general)",
       haircut_facial: "Limpieza facial",
       haircut_beard: "Barba",
       haircut_kids: "Niños",
-      combos_title: "🧔 Combos",
+      combos_title: "Combos",
       combo_1: "Corte + Facial",
       combo_2: "Corte + Arreglo de barba",
       combo_3: "Corte + Arreglo de barba + Facial",
-      other_title: "✨ Otros Servicios",
+      other_title: "Otros Servicios",
       other_decolorate_hair: "Decoloración de cabello",
       other_decolorate_beard: "Decoloración de barba",
       other_facial: "Limpieza facial",
-      other_wash: "Lavado de cabello"
+      other_wash: "Lavado de cabello",
+      currency: "Precios en pesos mexicanos (MXN)."
     },
     feedback: {
       eyebrow: "Testimonios",
-      title: "Lo que dicen de <span class=\"grad\">nosotros</span>",
+      title: "Lo que dicen de nosotros",
       review_1: "\"Buena atención\"",
       review_2: "\"Me gustó mucho la personalización de los servicios\"",
       review_3: "\"Me encantó el seguimiento que le da a cada corte.\""
     },
     findus: {
       eyebrow: "Ubicación",
-      title: "Encuéntranos <span class=\"grad\">en</span>",
-      hours_title: "Horario de <span class=\"grad\">Atención</span>",
+      title: "Encuéntranos",
+      hours_title: "Horario de Atención",
       day_monday: "Lunes",
       day_tuesday: "Martes",
       day_wednesday: "Miércoles",
       day_thursday: "Jueves",
       day_friday: "Viernes",
       day_saturday: "Sábado",
-      appointment: "Reservar una cita"
+      appointment: "Reservar una cita",
+      open: "Abierto hasta las 9 p.m.",
+      later: "Hoy abrimos a las 3 p.m.",
+      tomorrow: "Abrimos mañana a las 3 p.m.",
+      monday: "Abrimos el lunes a las 3 p.m."
     },
     footer: {
       premium: "Barbería Premium",
       rights: "© 2025 Urban Barber — Todos los derechos reservados &nbsp;",
-      made_by: "Hecho con ❤️ por"
+      made_by: "Hecho  por"
     }
   },
   en: {
@@ -78,52 +83,57 @@ const translations = {
       title: "Urban <span class=\"grad\">Barber</span>",
       sub: "Welcome to a space where precision, style, and personalized attention combine to help you look and feel your best.",
       contact_us: "Contact US",
-      scroll: "Scroll"
+      services: "View services"
     },
     welcome: {
       eyebrow: "Our Story",
-      title: "Welcome to <span class=\"grad\">Urban Barber</span>",
+      title: "Welcome to Urban Barber",
       p: "We don't believe in generic haircuts. Each person has a unique essence, and our job is to help you project it authentically.<br><br>We're a barbershop focused on details, facial structure, and personal image. We strive to ensure each client leaves with a style that truly connects with their personality, their face, and their lifestyle.<br>Here, the service is direct, professional, and natural. No exaggeration. Just good work, good vibes, and noticeable results.",
       quote: "“You didn’t come into this world to be just another face in the crowd, but to express something unique.”",
-      quote_cite: "-Paramahansa Yogananda",
+      quote_cite: "Paramahansa Yogananda",
       btn: "View Services →"
     },
     services: {
       eyebrow: "What we offer",
       title: "Services",
-      haircut_title: "✂ HairCut",
+      haircut_title: "Haircut",
       haircut_all: "Haircut (all)",
       haircut_facial: "Face Facial",
       haircut_beard: "Beard Trim",
       haircut_kids: "Kids",
-      combos_title: "🧔 Combos",
+      combos_title: "Combos",
       combo_1: "Haircut + Face facial",
       combo_2: "Haircut + Beard Trim",
       combo_3: "Haircut + Beard Trim + Face Facial",
-      other_title: "✨ Other Services",
+      other_title: "Other Services",
       other_decolorate_hair: "Decolorate hair",
       other_decolorate_beard: "Decolorate beard",
       other_facial: "Face facial",
-      other_wash: "Hair wash"
+      other_wash: "Hair wash",
+      currency: "Prices in Mexican pesos (MXN)."
     },
     feedback: {
       eyebrow: "Testimonials",
-      title: "What they said about <span class=\"grad\">us</span>",
+      title: "What they said about us",
       review_1: "\"Good attention\"",
       review_2: "\"I really liked the personalization of the services\"",
       review_3: "\"I loved the follow-up she gives with each cut.\""
     },
     findus: {
       eyebrow: "Location",
-      title: "Find us <span class=\"grad\">in</span>",
-      hours_title: "Opening <span class=\"grad\">Hours</span>",
+      title: "Find us",
+      hours_title: "Opening Hours",
       day_monday: "Monday",
       day_tuesday: "Tuesday",
       day_wednesday: "Wednesday",
       day_thursday: "Thursday",
       day_friday: "Friday",
       day_saturday: "Saturday",
-      appointment: "Book an appointment"
+      appointment: "Book an appointment",
+      open: "Open until 9 p.m.",
+      later: "Opens today at 3 p.m.",
+      tomorrow: "Opens tomorrow at 3 p.m.",
+      monday: "Opens Monday at 3 p.m."
     },
     footer: {
       premium: "Premium Barber Shop",
@@ -163,6 +173,7 @@ function updateContent() {
 
   // Set html lang attribute
   document.documentElement.setAttribute('lang', currentLang);
+  document.dispatchEvent(new Event('langchange'));
 }
 
 function toggleLanguage() {
