@@ -13,3 +13,11 @@ const isHoliday = (() => {
     return date.getUTCDay() === 1 && Math.ceil(day / 7) === MONDAYS[month];
   };
 })();
+
+// Horario por día, en horas de 24. `last` es la última cita.
+// Devuelve null si ese día está cerrado: domingos y festivos.
+const hoursFor = date => {
+  const weekday = date.getUTCDay();
+  if (weekday === 0 || isHoliday(date)) return null;
+  return weekday === 6 ? { open: 8, close: 16, last: 14 } : { open: 15, close: 21, last: 19 };
+};

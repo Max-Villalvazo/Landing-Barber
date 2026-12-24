@@ -20,9 +20,9 @@ Sin estos datos no se puede terminar varias fases. Consíguelos antes de empezar
 | # | Dato | Lo usa | Estado (24 dic 2026) |
 |---|---|---|---|
 | 0.1 | Teléfono correcto | Fases 1, 2 | **Listo:** 312 434 6300 |
-| 0.2 | Horario real | Fases 1, 2 | **Listo:** 3:00 a 9:00 p.m., lunes a sábado, como dice la web. Última cita 7:00 p.m. Cerrado en días festivos oficiales (`scripts/holidays.js`) |
+| 0.2 | Horario real | Fases 1, 2 | **Listo:** lunes a viernes de 3:00 a 9:00 p.m. (última cita 7:00 p.m.) y sábados de 8:00 a.m. a 4:00 p.m. (última cita 2:00 p.m., por confirmar). Cerrado en días festivos oficiales (`scripts/holidays.js`) |
 | 0.3 | Colonia y Facebook correctos | Fases 1, 2 | **Listo:** colonia Linda Vista; se quitó el enlace de Facebook por ahora |
-| 0.4 | Corregir la ficha de Fresha | Fase 1 | La ficha es del negocio. **Pendiente del dueño:** cambiar en Fresha el teléfono a 312 434 6300 y el horario a lunes a sábado, 3:00 a 9:00 p.m. |
+| 0.4 | Corregir la ficha de Fresha | Fase 1 | La ficha es del negocio. **Pendiente del dueño:** cambiar en Fresha el teléfono a 312 434 6300 y el horario a lunes a viernes de 3:00 a 9:00 p.m. y sábados de 8:00 a.m. a 4:00 p.m. |
 | 0.5 | Políticas | Fase 4 | **Listo:** solo con cita; agendar con mínimo 1 hora de anticipación; 15 min de tolerancia; cancelar mínimo 1 hora antes; pago en efectivo o transferencia |
 | 0.6 | Precio y duración de cada servicio | Fase 3 | Corte: 45 min. Combos: de 1 h a 1 h 20 min aprox. Los servicios sin precio se quitaron de la web. **Pendiente:** duración de barba, facial y niños |
 | 0.7 | Nombre y foto del barbero | Fase 4 | Un solo barbero, el dueño. Nombre a mostrar y foto: **pendientes** |

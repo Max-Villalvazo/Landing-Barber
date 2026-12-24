@@ -4,29 +4,20 @@ const translations = {
       home: "Inicio",
       about: "Nosotros",
       services: "Servicios",
+      catalog: "Catálogo",
       contact: "Contacto",
-      book: "Reservar",
-      contact_us: "Contáctanos"
+      book: "Reservar"
     },
     hero: {
-      eyebrow: "Sirviendo desde 2022",
-      title: "Urban Barber",
-      sub: "Bienvenido a un espacio donde la precisión, el estilo y la atención personalizada se combinan para ayudarte a lucir y sentirte de la mejor manera.",
-      contact_us: "Contáctanos",
+      sub: "Barbería en Villa de Álvarez, Colima",
       services: "Ver servicios",
-      google: "en Google",
-      from: "Corte $200"
+      google: "en Google"
     },
     welcome: {
-      eyebrow: "Nuestra Historia",
-      title: "Bienvenido a Urban Barber",
-      p: "No creemos en los cortes de cabello genéricos. Cada persona tiene una esencia única, y nuestro trabajo es ayudarte a proyectarla de manera auténtica.<br><br>Somos una barbería enfocada en los detalles, la estructura facial y la imagen personal. Nos esforzamos para que cada cliente se vaya con un estilo que realmente conecte con su personalidad, su rostro y su estilo de vida.<br>Aquí, el servicio es directo, profesional y natural. Sin exageraciones. Solo buen trabajo, buenas vibras y resultados notables.",
-      quote: "“No viniste a este mundo para ser una cara más en la multitud, sino para expresar algo único.”",
-      quote_cite: "Paramahansa Yogananda",
-      btn: "Ver Servicios →"
+      title: "Nosotros",
+      p: "Somos una barbería enfocada en los detalles, la estructura facial y la imagen personal. El servicio es directo, profesional y natural."
     },
     services: {
-      eyebrow: "Lo que ofrecemos",
       title: "Servicios",
       haircut_title: "Corte de Cabello",
       haircut_all: "Corte de cabello (general)",
@@ -39,37 +30,43 @@ const translations = {
       combo_3: "Corte + Arreglo de barba + Facial",
       currency: "Precios en pesos mexicanos (MXN)."
     },
+    catalog: {
+      title: "Catálogo",
+      cut_1: "Corte peinado hacia atrás con degradado bajo",
+      cut_2: "Corte ondulado con degradado en la sien y barba perfilada",
+      cut_3: "Diseño de líneas curvas rapado en el costado",
+      cut_4: "Corte clásico con degradado medio",
+      cut_5: "Barba perfilada con degradado en la patilla",
+      cut_6: "Degradado con líneas rapadas hacia la nuca",
+      cut_7: "Corte ondulado con barba corta"
+    },
     feedback: {
-      eyebrow: "Testimonios",
-      title: "Lo que dicen de nosotros",
+      title: "Reseñas",
       review_1: "\"Buena atención\"",
       review_2: "\"Me gustó mucho la personalización de los servicios\"",
       review_3: "\"Me encantó el seguimiento que le da a cada corte.\""
     },
     findus: {
-      eyebrow: "Ubicación",
       title: "Encuéntranos",
-      hours_title: "Horario de Atención",
-      day_monday: "Lunes",
-      day_tuesday: "Martes",
-      day_wednesday: "Miércoles",
-      day_thursday: "Jueves",
-      day_friday: "Viernes",
-      day_saturday: "Sábado",
+      hours_title: "Horario",
+      weekdays: "Lunes a viernes",
+      saturday: "Sábado",
+      holidays: "Domingos y festivos",
+      closed: "Cerrado",
       appointment: "Reservar una cita",
-      open: "Abierto hasta las 9 p.m.",
-      later: "Hoy abrimos a las 3 p.m.",
-      tomorrow: "Abrimos mañana a las 3 p.m.",
-      next: "Abrimos el {day} a las 3 p.m.",
-      holidays: "Días festivos",
-      closed: "Cerrado"
+      open: "Abierto hasta las {time}",
+      later: "Hoy abrimos a las {time}",
+      tomorrow: "Abrimos mañana a las {time}",
+      next: "Abrimos el {day} a las {time}"
     },
     book: {
       title: "Solicita tu cita",
-      note: "Elige y envía el mensaje por WhatsApp. Tu cita queda confirmada cuando te respondamos.",
-      service: "1. Servicio",
-      day: "2. Día",
-      time: "3. Hora",
+      note: "Tu cita queda confirmada cuando te respondamos por WhatsApp.",
+      service: "Servicio",
+      day: "Día",
+      time: "Hora",
+      choose: "Elegir",
+      day_first: "Primero elige el día",
       send: "Enviar por WhatsApp",
       pick: "Elige servicio, día y hora.",
       today: "Hoy",
@@ -77,39 +74,28 @@ const translations = {
       message: "Hola, quiero agendar: {service}, el {date} a las {time}."
     },
     footer: {
-      premium: "Barbería Premium",
-      rights: "© 2025 Urban Barber — Todos los derechos reservados &nbsp;",
-      made_by: "Hecho  por"
+      made_by: "Hecho por"
     }
   },
   en: {
     nav: {
       home: "Home",
-      about: "About us",
-      services: "Service",
+      about: "About",
+      services: "Services",
+      catalog: "Catalogue",
       contact: "Contact",
-      book: "Book",
-      contact_us: "Contact US"
+      book: "Book"
     },
     hero: {
-      eyebrow: "Serving since 2022",
-      title: "Urban Barber",
-      sub: "Welcome to a space where precision, style, and personalized attention combine to help you look and feel your best.",
-      contact_us: "Contact US",
+      sub: "Barbershop in Villa de Álvarez, Colima",
       services: "View services",
-      google: "on Google",
-      from: "Haircut $200"
+      google: "on Google"
     },
     welcome: {
-      eyebrow: "Our Story",
-      title: "Welcome to Urban Barber",
-      p: "We don't believe in generic haircuts. Each person has a unique essence, and our job is to help you project it authentically.<br><br>We're a barbershop focused on details, facial structure, and personal image. We strive to ensure each client leaves with a style that truly connects with their personality, their face, and their lifestyle.<br>Here, the service is direct, professional, and natural. No exaggeration. Just good work, good vibes, and noticeable results.",
-      quote: "“You didn’t come into this world to be just another face in the crowd, but to express something unique.”",
-      quote_cite: "Paramahansa Yogananda",
-      btn: "View Services →"
+      title: "About",
+      p: "We're a barbershop focused on details, facial structure, and personal image. The service is direct, professional, and natural."
     },
     services: {
-      eyebrow: "What we offer",
       title: "Services",
       haircut_title: "Haircut",
       haircut_all: "Haircut (all)",
@@ -122,37 +108,43 @@ const translations = {
       combo_3: "Haircut + Beard Trim + Face Facial",
       currency: "Prices in Mexican pesos (MXN)."
     },
+    catalog: {
+      title: "Catalogue",
+      cut_1: "Slicked-back cut with a low fade",
+      cut_2: "Wavy cut with a temple fade and lined-up beard",
+      cut_3: "Curved line design shaved into the side",
+      cut_4: "Classic cut with a mid fade",
+      cut_5: "Lined-up beard with a faded sideburn",
+      cut_6: "Fade with shaved lines towards the nape",
+      cut_7: "Wavy cut with a short beard"
+    },
     feedback: {
-      eyebrow: "Testimonials",
-      title: "What they said about us",
+      title: "Reviews",
       review_1: "\"Good attention\"",
       review_2: "\"I really liked the personalization of the services\"",
-      review_3: "\"I loved the follow-up she gives with each cut.\""
+      review_3: "\"I loved the follow-up given to each cut.\""
     },
     findus: {
-      eyebrow: "Location",
       title: "Find us",
-      hours_title: "Opening Hours",
-      day_monday: "Monday",
-      day_tuesday: "Tuesday",
-      day_wednesday: "Wednesday",
-      day_thursday: "Thursday",
-      day_friday: "Friday",
-      day_saturday: "Saturday",
+      hours_title: "Hours",
+      weekdays: "Monday to Friday",
+      saturday: "Saturday",
+      holidays: "Sundays and public holidays",
+      closed: "Closed",
       appointment: "Book an appointment",
-      open: "Open until 9 p.m.",
-      later: "Opens today at 3 p.m.",
-      tomorrow: "Opens tomorrow at 3 p.m.",
-      next: "Opens {day} at 3 p.m.",
-      holidays: "Public holidays",
-      closed: "Closed"
+      open: "Open until {time}",
+      later: "Opens today at {time}",
+      tomorrow: "Opens tomorrow at {time}",
+      next: "Opens {day} at {time}"
     },
     book: {
       title: "Request your appointment",
-      note: "Pick your options and send the message on WhatsApp. Your appointment is confirmed once we reply.",
-      service: "1. Service",
-      day: "2. Day",
-      time: "3. Time",
+      note: "Your appointment is confirmed once we reply on WhatsApp.",
+      service: "Service",
+      day: "Day",
+      time: "Time",
+      choose: "Choose",
+      day_first: "Choose a day first",
       send: "Send on WhatsApp",
       pick: "Choose a service, day and time.",
       today: "Today",
@@ -160,9 +152,7 @@ const translations = {
       message: "Hi, I'd like to book: {service}, on {date} at {time}."
     },
     footer: {
-      premium: "Premium Barber Shop",
-      rights: "© 2025 Urban Barber — All rights reserved &nbsp;",
-      made_by: "Hecho por"
+      made_by: "Made by"
     }
   }
 };
@@ -185,6 +175,10 @@ function updateContent() {
         element.textContent = translation;
       }
     }
+  });
+
+  document.querySelectorAll('[data-i18n-alt]').forEach(img => {
+    img.alt = getNestedTranslation(translations[currentLang], img.dataset.i18nAlt) || img.alt;
   });
 
   // Update language toggle button text and aria-label

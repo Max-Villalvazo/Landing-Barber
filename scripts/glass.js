@@ -2,7 +2,7 @@
 // La refracción usa un filtro SVG en backdrop-filter, que hoy solo dibuja
 // Chromium; en los demás navegadores queda el vidrio esmerilado de CSS.
 (() => {
-  const items = [...document.querySelectorAll('.glass:not(.map-card)')];
+  const items = [...document.querySelectorAll('.glass')];
   const svg = document.getElementById('lenses');
   const chromium = navigator.userAgentData?.brands.some(b => b.brand === 'Chromium')
     || /Chrome\//.test(navigator.userAgent);
@@ -44,16 +44,15 @@
     const w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
     if (!w || !h || el.dataset.size === `${w}x${h}`) return;
     el.dataset.size = `${w}x${h}`;
-    const isLens = !!el.closest('.lens');
     const radius = Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0, w / 2, h / 2);
-    const bezel = isLens ? w * 0.48 : Math.min(34, h / 2);
-    const strength = isLens ? w * 0.3 : Math.min(90, h * 0.9);
+    const bezel = Math.min(34, h / 2);
+    const strength = Math.min(90, h * 0.9);
     const id = `lens-${index}`;
     document.getElementById(id)?.remove();
     svg.insertAdjacentHTML('beforeend', `
       <filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
         <feImage href="${lensMap(w, h, radius, bezel)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="map"/>
-        <feGaussianBlur in="SourceGraphic" stdDeviation="${isLens ? 0.01 : 2}" result="soft"/>
+        <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="soft"/>
         <feDisplacementMap in="soft" in2="map" scale="${strength}" xChannelSelector="R" yChannelSelector="G"/>
       </filter>`);
     el.style.setProperty('--lens', `url(#${id})`);

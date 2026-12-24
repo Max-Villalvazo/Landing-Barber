@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Urban Barber — Barbería en Villa de Álvarez</title>
   <meta name="description"
-    content="Cortes, barba y facial en Villa de Álvarez, Colima. Lunes a sábado de 3:00 a 9:00 p.m. Reserva por WhatsApp.">
+    content="Cortes, barba y facial en Villa de Álvarez, Colima. Lunes a viernes de 3:00 a 9:00 p.m. y sábados de 8:00 a.m. a 4:00 p.m. Reserva por WhatsApp.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..600&family=Marcellus&display=swap"
@@ -14,7 +14,6 @@
   <link rel="stylesheet" href="./css/glass.css">
   <script>
     document.documentElement.dataset.theme = localStorage.getItem('bs-theme') || 'dark';
-    document.documentElement.classList.add('js');
   </script>
 </head>
 
@@ -28,6 +27,7 @@
       <a href="#home" class="item-menu active" data-i18n="nav.home">Inicio</a>
       <a href="#welcome" class="item-menu" data-i18n="nav.about">Nosotros</a>
       <a href="#services" class="item-menu" data-i18n="nav.services">Servicios</a>
+      <a href="#catalog" class="item-menu" data-i18n="nav.catalog">Catálogo</a>
       <a href="#findUs" class="item-menu" data-i18n="nav.contact">Contacto</a>
     </nav>
     <div class="tools">
@@ -42,6 +42,7 @@
     <a href="#home" data-i18n="nav.home">Inicio</a>
     <a href="#welcome" data-i18n="nav.about">Nosotros</a>
     <a href="#services" data-i18n="nav.services">Servicios</a>
+    <a href="#catalog" data-i18n="nav.catalog">Catálogo</a>
     <a href="#findUs" data-i18n="nav.contact">Contacto</a>
   </div>
 
@@ -50,133 +51,148 @@
     <!-- Inicio -->
     <section id="home">
       <div class="hero-content">
-        <p class="since" data-i18n="hero.eyebrow">Sirviendo desde 2022</p>
         <h1>Urban Barber</h1>
-        <p class="hero-sub" data-i18n="hero.sub">Bienvenido a un espacio donde la precisión, el estilo y la atención personalizada se combinan para ayudarte a lucir y sentirte de la mejor manera.</p>
+        <p class="hero-sub" data-i18n="hero.sub">Barbería en Villa de Álvarez, Colima</p>
         <div class="actions">
-          <a href="#book" class="btn btn-solid" data-i18n="findus.appointment">Reservar una cita</a>
-          <a href="#services" class="btn glass" data-i18n="hero.services">Ver servicios</a>
+          <a href="#book" class="btn" data-i18n="findus.appointment">Reservar una cita</a>
+          <a href="#services" class="link" data-i18n="hero.services">Ver servicios</a>
         </div>
-        <ul class="trust">
-          <li><a href="https://maps.google.com/?cid=10338143317967920064" target="_blank" rel="noopener"><span aria-hidden="true">★</span> 5.0 <span data-i18n="hero.google">en Google</span> (6)</a></li>
-          <li><a href="#services" data-i18n="hero.from">Corte $200</a></li>
+        <ul class="facts">
+          <li><a class="link" href="https://maps.google.com/?cid=10338143317967920064" target="_blank" rel="noopener">5.0 <span data-i18n="hero.google">en Google</span> (6)</a></li>
           <li id="heroStatus"></li>
         </ul>
       </div>
-      <div class="lens" aria-hidden="true"><div class="glass"></div></div>
     </section>
 
     <!-- Nosotros -->
     <section id="welcome">
-      <div class="inner welcome-grid">
-        <div class="glass card logo-card"><img src="./images/ub_withe.png" alt="Logo UB Estudio" loading="lazy"></div>
-        <div class="welcome-text">
-          <h2 data-i18n="welcome.title">Bienvenido a Urban Barber</h2>
-          <p data-i18n="welcome.p" data-i18n-html="true">No creemos en los cortes de cabello genéricos. Cada persona tiene una esencia única, y nuestro trabajo es ayudarte a proyectarla de manera auténtica.<br><br>Somos una barbería enfocada en los detalles, la estructura facial y la imagen personal. Nos esforzamos para que cada cliente se vaya con un estilo que realmente conecte con su personalidad, su rostro y su estilo de vida.<br>Aquí, el servicio es directo, profesional y natural. Sin exageraciones. Solo buen trabajo, buenas vibras y resultados notables.</p>
-          <blockquote class="glass card">
-            <p data-i18n="welcome.quote">“No viniste a este mundo para ser una cara más en la multitud, sino para expresar algo único.”</p>
-            <cite data-i18n="welcome.quote_cite">Paramahansa Yogananda</cite>
-          </blockquote>
+      <div class="inner split">
+        <img class="logo" src="./images/ub_withe.png" alt="Logo UB Estudio" width="1563" height="1563" loading="lazy">
+        <div>
+          <h2 data-i18n="welcome.title">Nosotros</h2>
+          <p class="about" data-i18n="welcome.p">Somos una barbería enfocada en los detalles, la estructura facial y la imagen personal. El servicio es directo, profesional y natural.</p>
         </div>
       </div>
     </section>
 
     <!-- Servicios -->
     <section id="services">
-      <div class="inner">
-        <h2 data-i18n="services.title">Servicios</h2>
-        <p class="note" data-i18n="services.currency">Precios en pesos mexicanos (MXN).</p>
-        <div class="grid-3 grid-2">
-          <article class="glass card">
-            <h3 data-i18n="services.haircut_title">Corte de Cabello</h3>
-            <ul>
-              <li><a href="#book" data-service="haircut_all"><span data-i18n="services.haircut_all">Corte de cabello (general)</span><b>$200</b></a></li>
-              <li><a href="#book" data-service="haircut_facial"><span data-i18n="services.haircut_facial">Limpieza facial</span><b>$120</b></a></li>
-              <li><a href="#book" data-service="haircut_beard"><span data-i18n="services.haircut_beard">Barba</span><b>$120</b></a></li>
-              <li><a href="#book" data-service="haircut_kids"><span data-i18n="services.haircut_kids">Niños</span><b>$150</b></a></li>
-            </ul>
-          </article>
-          <article class="glass card">
+      <div class="inner split">
+        <div class="split-head">
+          <h2 data-i18n="services.title">Servicios</h2>
+          <p class="note" data-i18n="services.currency">Precios en pesos mexicanos (MXN).</p>
+        </div>
+        <div class="svc-groups">
+          <div>
             <h3 data-i18n="services.combos_title">Combos</h3>
             <ul>
-              <li><a href="#book" data-service="combo_1"><span data-i18n="services.combo_1">Corte + Facial</span><b>$300</b></a></li>
-              <li><a href="#book" data-service="combo_2"><span data-i18n="services.combo_2">Corte + Arreglo de barba</span><b>$300</b></a></li>
-              <li><a href="#book" data-service="combo_3"><span data-i18n="services.combo_3">Corte + Arreglo de barba + Facial</span><b>$350</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="combo_3"><span data-i18n="services.combo_3">Corte + Arreglo de barba + Facial</span><b>$350</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="combo_2"><span data-i18n="services.combo_2">Corte + Arreglo de barba</span><b>$300</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="combo_1"><span data-i18n="services.combo_1">Corte + Facial</span><b>$280</b></a></li>
             </ul>
-          </article>
+          </div>
+          <div>
+            <h3 data-i18n="services.haircut_title">Corte de Cabello</h3>
+            <ul>
+              <li><a class="svc-row" href="#book" data-service="haircut_all"><span data-i18n="services.haircut_all">Corte de cabello (general)</span><b>$200</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="haircut_kids"><span data-i18n="services.haircut_kids">Niños</span><b>$150</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="haircut_beard"><span data-i18n="services.haircut_beard">Barba</span><b>$120</b></a></li>
+              <li><a class="svc-row" href="#book" data-service="haircut_facial"><span data-i18n="services.haircut_facial">Limpieza facial</span><b>$120</b></a></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Testimonios -->
-    <section id="feedback">
+    <!-- Catálogo -->
+    <section id="catalog">
       <div class="inner">
-        <h2 data-i18n="feedback.title">Lo que dicen de nosotros</h2>
-        <div class="grid-3">
-          <figure class="glass card"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote data-i18n="feedback.review_1">"Buena atención"</blockquote><figcaption>Saúl Ruiz</figcaption></figure>
-          <figure class="glass card"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote data-i18n="feedback.review_2">"Me gustó mucho la personalización de los servicios"</blockquote><figcaption>Braulio Urzua</figcaption></figure>
-          <figure class="glass card"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote data-i18n="feedback.review_3">"Me encantó el seguimiento que le da a cada corte."</blockquote><figcaption>Angel Corona</figcaption></figure>
+        <ul class="photos">
+          <li><h2 data-i18n="catalog.title">Catálogo</h2></li>
+          <li><img src="./images/catalogo/corte-1.webp" alt="Corte peinado hacia atrás con degradado bajo" data-i18n-alt="catalog.cut_1" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-2.webp" alt="Corte ondulado con degradado en la sien y barba perfilada" data-i18n-alt="catalog.cut_2" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-3.webp" alt="Diseño de líneas curvas rapado en el costado" data-i18n-alt="catalog.cut_3" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-4.webp" alt="Corte clásico con degradado medio" data-i18n-alt="catalog.cut_4" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-5.webp" alt="Barba perfilada con degradado en la patilla" data-i18n-alt="catalog.cut_5" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-6.webp" alt="Degradado con líneas rapadas hacia la nuca" data-i18n-alt="catalog.cut_6" width="720" height="960" loading="lazy"></li>
+          <li><img src="./images/catalogo/corte-7.webp" alt="Corte ondulado con barba corta" data-i18n-alt="catalog.cut_7" width="720" height="960" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section id="feedback">
+      <div class="inner split">
+        <h2 class="split-head" data-i18n="feedback.title">Reseñas</h2>
+        <div class="reviews">
+          <figure><blockquote data-i18n="feedback.review_1">"Buena atención"</blockquote><figcaption>Saúl Ruiz</figcaption></figure>
+          <figure><blockquote data-i18n="feedback.review_2">"Me gustó mucho la personalización de los servicios"</blockquote><figcaption>Braulio Urzua</figcaption></figure>
+          <figure><blockquote data-i18n="feedback.review_3">"Me encantó el seguimiento que le da a cada corte."</blockquote><figcaption>Angel Corona</figcaption></figure>
         </div>
       </div>
     </section>
 
     <!-- Reserva -->
     <section id="book">
-      <div class="inner book-inner">
-        <h2 data-i18n="book.title">Solicita tu cita</h2>
-        <p class="note" data-i18n="book.note">Elige y envía el mensaje por WhatsApp. Tu cita queda confirmada cuando te respondamos.</p>
-        <div class="glass card book-card">
-          <fieldset><legend data-i18n="book.service">1. Servicio</legend><div class="chips" id="bookService"></div></fieldset>
-          <fieldset><legend data-i18n="book.day">2. Día</legend><div class="chips" id="bookDay"></div></fieldset>
-          <fieldset><legend data-i18n="book.time">3. Hora</legend><div class="chips" id="bookTime"></div></fieldset>
-          <p id="bookSummary" aria-live="polite"></p>
-          <a id="bookSend" class="btn btn-solid" href="https://wa.me/523124346300?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener" data-i18n="book.send">Enviar por WhatsApp</a>
+      <div class="inner split">
+        <div class="split-head">
+          <h2 data-i18n="book.title">Solicita tu cita</h2>
+          <p class="note" data-i18n="book.note">Tu cita queda confirmada cuando te respondamos por WhatsApp.</p>
+        </div>
+        <div class="form">
+          <div class="field field-wide">
+            <label for="bookService" data-i18n="book.service">Servicio</label>
+            <div class="select"><select id="bookService" required></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5"/></svg></div>
+          </div>
+          <div class="field">
+            <label for="bookDay" data-i18n="book.day">Día</label>
+            <div class="select"><select id="bookDay" required></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5"/></svg></div>
+          </div>
+          <div class="field">
+            <label for="bookTime" data-i18n="book.time">Hora</label>
+            <div class="select"><select id="bookTime" required></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5"/></svg></div>
+          </div>
+          <div class="form-end">
+            <p id="bookSummary" aria-live="polite"></p>
+            <a id="bookSend" class="btn" href="https://wa.me/523124346300?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener" data-i18n="book.send">Enviar por WhatsApp</a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Contacto -->
     <section id="findUs">
-      <div class="inner findus-grid">
-        <div class="findus-map">
+      <div class="inner split">
+        <div>
           <h2 data-i18n="findus.title">Encuéntranos</h2>
           <address>Luis Arvizu Negrete #420, Col. Linda Vista, Villa de Álvarez</address>
-          <div class="glass card map-card">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1854.557206119906!2d-103.74349969445218!3d19.2897024274851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842545c8523ec3c9%3A0x8f787692e88e5bc0!2sUrban%20barber!5e0!3m2!1ses!2sus!4v1779157142167!5m2!1ses!2sus"
-              title="Urban Barber en Google Maps" allowfullscreen loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-        </div>
-        <div class="glass card hours-card">
-          <h3 data-i18n="findus.hours_title">Horario de Atención</h3>
-          <p id="status"></p>
+          <h3 data-i18n="findus.hours_title">Horario</h3>
           <dl id="hours">
-            <div data-day="1"><dt data-i18n="findus.day_monday">Lunes</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div data-day="2"><dt data-i18n="findus.day_tuesday">Martes</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div data-day="3"><dt data-i18n="findus.day_wednesday">Miércoles</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div data-day="4"><dt data-i18n="findus.day_thursday">Jueves</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div data-day="5"><dt data-i18n="findus.day_friday">Viernes</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div data-day="6"><dt data-i18n="findus.day_saturday">Sábado</dt><dd>3:00 – 9:00 p.m.</dd></div>
-            <div><dt data-i18n="findus.holidays">Días festivos</dt><dd data-i18n="findus.closed">Cerrado</dd></div>
+            <div><dt data-i18n="findus.weekdays">Lunes a viernes</dt><dd>3:00 – 9:00 p.m.</dd></div>
+            <div><dt data-i18n="findus.saturday">Sábado</dt><dd>8:00 a.m. – 4:00 p.m.</dd></div>
+            <div><dt data-i18n="findus.holidays">Domingos y festivos</dt><dd data-i18n="findus.closed">Cerrado</dd></div>
           </dl>
-          <a href="#book" class="btn btn-solid" data-i18n="findus.appointment">Reservar una cita</a>
+          <p id="status"></p>
         </div>
+        <iframe class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1854.557206119906!2d-103.74349969445218!3d19.2897024274851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842545c8523ec3c9%3A0x8f787692e88e5bc0!2sUrban%20barber!5e0!3m2!1ses!2sus!4v1779157142167!5m2!1ses!2sus"
+          title="Urban Barber en Google Maps" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </section>
 
   </main>
 
-  <div id="bookbar"><a href="#book" class="btn btn-solid" data-i18n="findus.appointment">Reservar una cita</a></div>
+  <div id="bookbar"><a href="#book" class="btn" data-i18n="findus.appointment">Reservar una cita</a></div>
 
   <footer id="footer">
     <div class="inner">
-      <img src="./images/logo.svg" alt="" width="72" height="72" loading="lazy">
-      <nav aria-label="Redes sociales">
-        <a class="btn glass" href="https://wa.me/523124346300?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener">312 434 6300</a>
-        <a class="btn glass" href="https://www.instagram.com/urbanb_estudio" target="_blank" rel="noopener">Instagram</a>
+      <img src="./images/logo.svg" alt="" width="48" height="48" loading="lazy">
+      <nav aria-label="Contacto y redes">
+        <a class="link" href="https://wa.me/523124346300?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener">312 434 6300</a>
+        <a class="link" href="https://www.instagram.com/urbanb_estudio" target="_blank" rel="noopener">Instagram</a>
       </nav>
-      <p><span data-i18n="footer.rights" data-i18n-html="true">© 2025 Urban Barber — Todos los derechos reservados &nbsp;</span><br><span data-i18n="footer.made_by">Hecho por</span> <a href="http://www.maxilanky.lat" target="_blank" rel="noopener noreferrer">Max Villalvazo</a></p>
+      <p>© Urban Barber. <span data-i18n="footer.made_by">Hecho por</span> <a class="link" href="http://www.maxilanky.lat" target="_blank" rel="noopener noreferrer">Max Villalvazo</a></p>
     </div>
   </footer>
 
