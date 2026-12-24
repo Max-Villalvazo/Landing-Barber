@@ -20,6 +20,7 @@
     document.body.style.overflow = open ? 'hidden' : '';
   }
   menuButton.addEventListener('click', () => setMenu(menu.inert));
+  $('.book-cta').addEventListener('click', () => setMenu(false));
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
   matchMedia('(min-width: 821px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
@@ -32,6 +33,15 @@
     }
   }), { rootMargin: '-50% 0px -50% 0px' });
   $$('main > section').forEach(s => sections.observe(s));
+
+  /* Barra de reserva en móvil: fuera de la portada y del panel */
+  const bar = $('#bookbar');
+  const inView = new Set();
+  const barWatch = new IntersectionObserver(entries => {
+    entries.forEach(e => inView[e.isIntersecting ? 'add' : 'delete'](e.target.id));
+    bar.classList.toggle('show', inView.size === 0);
+  });
+  [$('#home'), $('#book')].forEach(el => barWatch.observe(el));
 
   /* Entradas */
   const enter = new IntersectionObserver(entries => entries.forEach(e => {
@@ -76,19 +86,22 @@
 
   /* Abierto o cerrado, con la hora de Colima */
   function status() {
-    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
-      timeZone: 'America/Mexico_City', weekday: 'short', hour: 'numeric', hourCycle: 'h23'
-    }).formatToParts(new Date()).map(p => [p.type, p.value]));
-    const day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
-    const hour = +parts.hour;
-    const open = day > 0 && hour >= 15 && hour < 21;
-    let key = 'tomorrow';
-    if (open) key = 'open';
-    else if (day > 0 && hour < 15) key = 'later';
-    else if (day === 6) key = 'monday';
-    $('#status').textContent = translations[currentLang].findus[key];
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Mexico_City', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', hourCycle: 'h23'
+    }).formatToParts(new Date()).map(x => [x.type, +x.value]));
+    const date = offset => new Date(Date.UTC(p.year, p.month - 1, p.day + offset));
+    const works = d => d.getUTCDay() !== 0 && !isHoliday(d);
+    const today = works(date(0));
+    const open = today && p.hour >= 15 && p.hour < 21;
+    let next = 1;
+    while (!works(date(next))) next++;
+    const key = open ? 'open' : today && p.hour < 15 ? 'later' : next === 1 ? 'tomorrow' : 'next';
+    const weekday = new Intl.DateTimeFormat(currentLang === 'es' ? 'es-MX' : 'en-US', { timeZone: 'UTC', weekday: 'long' }).format(date(next));
+    const message = translations[currentLang].findus[key].replace('{day}', weekday);
+    $('#status').textContent = message;
     $('#status').classList.toggle('open', open);
-    $$('#hours > div').forEach(row => row.classList.toggle('today', +row.dataset.day === day));
+    $('#heroStatus').textContent = message;
+    $$('#hours > div').forEach(row => row.classList.toggle('today', today && +row.dataset.day === date(0).getUTCDay()));
   }
   setInterval(status, 60000);
   document.addEventListener('langchange', status);

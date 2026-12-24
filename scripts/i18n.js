@@ -5,6 +5,7 @@ const translations = {
       about: "Nosotros",
       services: "Servicios",
       contact: "Contacto",
+      book: "Reservar",
       contact_us: "Contáctanos"
     },
     hero: {
@@ -12,7 +13,9 @@ const translations = {
       title: "Urban Barber",
       sub: "Bienvenido a un espacio donde la precisión, el estilo y la atención personalizada se combinan para ayudarte a lucir y sentirte de la mejor manera.",
       contact_us: "Contáctanos",
-      services: "Ver servicios"
+      services: "Ver servicios",
+      google: "en Google",
+      from: "Corte $200"
     },
     welcome: {
       eyebrow: "Nuestra Historia",
@@ -34,11 +37,6 @@ const translations = {
       combo_1: "Corte + Facial",
       combo_2: "Corte + Arreglo de barba",
       combo_3: "Corte + Arreglo de barba + Facial",
-      other_title: "Otros Servicios",
-      other_decolorate_hair: "Decoloración de cabello",
-      other_decolorate_beard: "Decoloración de barba",
-      other_facial: "Limpieza facial",
-      other_wash: "Lavado de cabello",
       currency: "Precios en pesos mexicanos (MXN)."
     },
     feedback: {
@@ -62,7 +60,21 @@ const translations = {
       open: "Abierto hasta las 9 p.m.",
       later: "Hoy abrimos a las 3 p.m.",
       tomorrow: "Abrimos mañana a las 3 p.m.",
-      monday: "Abrimos el lunes a las 3 p.m."
+      next: "Abrimos el {day} a las 3 p.m.",
+      holidays: "Días festivos",
+      closed: "Cerrado"
+    },
+    book: {
+      title: "Solicita tu cita",
+      note: "Elige y envía el mensaje por WhatsApp. Tu cita queda confirmada cuando te respondamos.",
+      service: "1. Servicio",
+      day: "2. Día",
+      time: "3. Hora",
+      send: "Enviar por WhatsApp",
+      pick: "Elige servicio, día y hora.",
+      today: "Hoy",
+      tomorrow: "Mañana",
+      message: "Hola, quiero agendar: {service}, el {date} a las {time}."
     },
     footer: {
       premium: "Barbería Premium",
@@ -76,6 +88,7 @@ const translations = {
       about: "About us",
       services: "Service",
       contact: "Contact",
+      book: "Book",
       contact_us: "Contact US"
     },
     hero: {
@@ -83,7 +96,9 @@ const translations = {
       title: "Urban Barber",
       sub: "Welcome to a space where precision, style, and personalized attention combine to help you look and feel your best.",
       contact_us: "Contact US",
-      services: "View services"
+      services: "View services",
+      google: "on Google",
+      from: "Haircut $200"
     },
     welcome: {
       eyebrow: "Our Story",
@@ -105,11 +120,6 @@ const translations = {
       combo_1: "Haircut + Face facial",
       combo_2: "Haircut + Beard Trim",
       combo_3: "Haircut + Beard Trim + Face Facial",
-      other_title: "Other Services",
-      other_decolorate_hair: "Decolorate hair",
-      other_decolorate_beard: "Decolorate beard",
-      other_facial: "Face facial",
-      other_wash: "Hair wash",
       currency: "Prices in Mexican pesos (MXN)."
     },
     feedback: {
@@ -133,7 +143,21 @@ const translations = {
       open: "Open until 9 p.m.",
       later: "Opens today at 3 p.m.",
       tomorrow: "Opens tomorrow at 3 p.m.",
-      monday: "Opens Monday at 3 p.m."
+      next: "Opens {day} at 3 p.m.",
+      holidays: "Public holidays",
+      closed: "Closed"
+    },
+    book: {
+      title: "Request your appointment",
+      note: "Pick your options and send the message on WhatsApp. Your appointment is confirmed once we reply.",
+      service: "1. Service",
+      day: "2. Day",
+      time: "3. Time",
+      send: "Send on WhatsApp",
+      pick: "Choose a service, day and time.",
+      today: "Today",
+      tomorrow: "Tomorrow",
+      message: "Hi, I'd like to book: {service}, on {date} at {time}."
     },
     footer: {
       premium: "Premium Barber Shop",
